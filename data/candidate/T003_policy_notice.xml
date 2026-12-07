@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Renée Dubois</name>
+  <policyNumber>POL-T003</policyNumber>
+  <premium>568.45</premium>
+  <status>active</status>
+  <state>NC</state>
+</customer>

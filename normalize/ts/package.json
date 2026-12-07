@@ -1,0 +1,14 @@
+{
+  "name": "docgen-profiler-normalize-ts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "TypeScript-side normalization engine for docgen-profiler's engine-comparison exercise.",
+  "scripts": {
+    "normalize": "tsx normalize.ts ../../data/raw_records.json ../../out/normalized_ts.json"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

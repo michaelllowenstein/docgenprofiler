@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="payment_receipt" templateId="T038">
+  <recipient>Søren Holm</recipient>
+  <policyNumber>POL-T038</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>493.51</premium>
+</document>

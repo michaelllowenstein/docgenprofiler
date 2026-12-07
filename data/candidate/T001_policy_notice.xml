@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Hiroshi Watanabe</name>
+  <policy>POL-T001</policy>
+  <premium>737.57</premium>
+  <status>active</status>
+  <state>NY</state>
+</customer>

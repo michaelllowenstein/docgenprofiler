@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="billing_statement" templateId="T019">
+  <recipient>Lukas Bauer -Ø</recipient>
+  <policyNumber>POL-T019</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>952.87</premium>
+</document>

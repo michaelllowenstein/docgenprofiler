@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Lukas Bauer</name>
+  <policy>POL-T015</policy>
+  <premium>172.97</premium>
+  <status>pending</status>
+  <state>TX</state>
+</customer>

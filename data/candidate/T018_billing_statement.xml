@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Hiroshi Watanabe</name>
+  <policy>POL-T018</policy>
+  <premium>601.43</premium>
+  <status>cancelled</status>
+  <state>TX</state>
+</customer>

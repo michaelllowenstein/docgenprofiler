@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer xmlns="urn:docgen-profiler:unexpected-ns">
+  <name>Grace Okonkwo</name>
+  <policy>POL-T014</policy>
+  <premium>656.8</premium>
+  <status>lapsed</status>
+  <state>WA</state>
+</customer>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Jordan Blackfeather</name>
+  <policy>POL-T010</policy>
+  <premium>375.24</premium>
+  <status>pending</status>
+  <state>TX</state>
+</customer>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Renée Dubois</name>
+  <policy>POL-T042</policy>
+  <premium>95.62</premium>
+  <status>pending</status>
+  <state>CA</state>
+</customer>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Chidi Okafor Jr.</name>
+  <policy>POL-T030</policy>
+  <premium>48.75</premium>
+  <status>lapsed</status>
+  <state>NC</state>
+</customer>

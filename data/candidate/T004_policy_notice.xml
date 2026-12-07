@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer xmlns="urn:docgen-profiler:unexpected-ns">
+  <name>Fatima Al-Sayed Jr.</name>
+  <policy>POL-T004</policy>
+  <premium>594.73</premium>
+  <status>cancelled</status>
+  <state>FL</state>
+</customer>

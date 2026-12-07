@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Priya Natarajan</name>
+  <policy>POL-T033</policy>
+  <premium>374.33</premium>
+  <status>cancelled</status>
+  <state>NY</state>
+</customer>

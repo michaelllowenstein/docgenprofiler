@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="claim_confirmation" templateId="T015">
+  <recipient>Lukas Bauer</recipient>
+  <policyNumber>POL-T015</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>172.97</premium>
+</document>

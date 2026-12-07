@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer xmlns="urn:docgen-profiler:unexpected-ns">
+  <name>Hiroshi Watanabe Jr.</name>
+  <policy>POL-T008</policy>
+  <premium>583.56</premium>
+  <status>pending</status>
+  <state>NC</state>
+</customer>

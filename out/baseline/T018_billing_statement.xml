@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="billing_statement" templateId="T018">
+  <recipient>Hiroshi Watanabe</recipient>
+  <policyNumber>POL-T018</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>601.43</premium>
+</document>

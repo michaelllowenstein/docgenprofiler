@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Renée Dubois</name>
+  <policy>POL-T032</policy>
+  <premium>269.93</premium>
+  <status>cancelled</status>
+  <state>TX</state>
+</customer>

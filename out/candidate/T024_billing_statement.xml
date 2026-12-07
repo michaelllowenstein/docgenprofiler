@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="billing_statement" templateId="T024">
+  <recipient>Renée Dubois</recipient>
+  <policyNumber>POL-T024</policyNumber>
+  <disclosure>State-specific regulatory disclosure applies for CA.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>0</premium>
+</document>

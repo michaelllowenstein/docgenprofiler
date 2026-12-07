@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Alex Rivera</name>
+  <policy>POL-T031</policy>
+  <premium>524.28</premium>
+  <status>active</status>
+  <state>WA</state>
+</customer>

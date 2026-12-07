@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="billing_statement" templateId="T020">
+  <recipient>Priya Natarajan</recipient>
+  <policyNumber>POL-T020</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>762.95</premium>
+</document>

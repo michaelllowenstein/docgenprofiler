@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Renée Dubois</name>
+  <policy>POL-T043</policy>
+  <premium>0.0</premium>
+  <status>active</status>
+  <state>TX</state>
+</customer>

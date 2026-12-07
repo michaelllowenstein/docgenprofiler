@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Søren Holm</name>
+  <policy>POL-T038</policy>
+  <premium>493.51</premium>
+  <status>cancelled</status>
+  <state>AZ</state>
+</customer>

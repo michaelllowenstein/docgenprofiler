@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="claim_confirmation" templateId="T010">
+  <recipient>Jordan Blackfeather</recipient>
+  <policyNumber>POL-T010</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>375.24</premium>
+</document>

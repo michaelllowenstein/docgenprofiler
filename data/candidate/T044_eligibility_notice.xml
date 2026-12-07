@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Grace Okonkwo</name>
+  <policyNumber>POL-T044</policyNumber>
+  <premium>420.74</premium>
+  <status>lapsed</status>
+  <state>NY</state>
+</customer>

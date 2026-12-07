@@ -1,0 +1,9 @@
+id,category
+# Fill this in (as answers/my_diagnosis.csv -- not this .example file) after
+# triaging out/comparison.json. One row per template id you believe is
+# defective, with the category you think caused it. Valid categories:
+# field_mapping, namespace, rounding, encoding, conditional, xpath_compile
+#
+# Example:
+# T014,rounding
+# T022,conditional

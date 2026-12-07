@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Søren Holm</name>
+  <policy>POL-T039</policy>
+  <premium>966.22</premium>
+  <status>active</status>
+  <state>AZ</state>
+</customer>

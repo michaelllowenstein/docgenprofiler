@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="payment_receipt" templateId="T033">
+  <recipient>Priya Natarajan</recipient>
+  <policyNumber/>
+  <disclosure>State-specific regulatory disclosure applies for NY.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>374.33</premium>
+</document>

@@ -1,0 +1,93 @@
+{
+  "seed": 7,
+  "mutated": [
+    {
+      "id": "T021_billing_statement",
+      "category": "encoding"
+    },
+    {
+      "id": "T010_claim_confirmation",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T026_renewal_letter",
+      "category": "encoding"
+    },
+    {
+      "id": "T042_eligibility_notice",
+      "category": "xpath_compile"
+    },
+    {
+      "id": "T004_policy_notice",
+      "category": "namespace"
+    },
+    {
+      "id": "T005_policy_notice",
+      "category": "conditional"
+    },
+    {
+      "id": "T035_payment_receipt",
+      "category": "namespace"
+    },
+    {
+      "id": "T007_policy_notice",
+      "category": "conditional"
+    },
+    {
+      "id": "T024_billing_statement",
+      "category": "rounding"
+    },
+    {
+      "id": "T038_payment_receipt",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T044_eligibility_notice",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T033_payment_receipt",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T014_claim_confirmation",
+      "category": "namespace"
+    },
+    {
+      "id": "T003_policy_notice",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T006_policy_notice",
+      "category": "xpath_compile"
+    },
+    {
+      "id": "T028_renewal_letter",
+      "category": "conditional"
+    },
+    {
+      "id": "T027_renewal_letter",
+      "category": "rounding"
+    },
+    {
+      "id": "T045_eligibility_notice",
+      "category": "xpath_compile"
+    },
+    {
+      "id": "T008_policy_notice",
+      "category": "namespace"
+    },
+    {
+      "id": "T031_renewal_letter",
+      "category": "field_mapping"
+    },
+    {
+      "id": "T018_billing_statement",
+      "category": "xpath_compile"
+    },
+    {
+      "id": "T036_payment_receipt",
+      "category": "field_mapping"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="payment_receipt" templateId="T035">
+  <recipient>Chidi Okafor</recipient>
+  <policyNumber>POL-T035</policyNumber>
+  <disclosure>Standard disclosure applies.</disclosure>
+  <eligibility>not-eligible</eligibility>
+  <premium>0.00</premium>
+</document>

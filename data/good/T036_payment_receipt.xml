@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customer>
+  <name>Lukas Bauer</name>
+  <policy>POL-T036</policy>
+  <premium>457.66</premium>
+  <status>active</status>
+  <state>FL</state>
+</customer>

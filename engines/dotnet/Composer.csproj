@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!--
+      Reference-only in this archive: no .NET SDK in the environment this
+      archive was built in, so this is NOT compiled or executed here --
+      same honest caveat as the original docgen-profiler lineage.
+      On a machine with the .NET 8 SDK installed:
+        dotnet run --project engines/dotnet -- <templatesDir> <dataDir> <outDir>
+    -->
+  </PropertyGroup>
+</Project>
